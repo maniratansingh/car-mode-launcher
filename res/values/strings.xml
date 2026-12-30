@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Car Mode</string>
+    <string name="acc_desc">Car Mode watcher: while a Car Mode split (YouTube / YouTube Music + Maps) is on screen, pressing Back returns to the full-screen Car Mode launcher. It draws nothing over other apps.</string>
+</resources>

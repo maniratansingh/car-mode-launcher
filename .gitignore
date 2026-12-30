@@ -1,0 +1,7 @@
+build/
+dl/
+libs/
+*.keystore
+*.idsig
+CarMode.apk
+.DS_Store
