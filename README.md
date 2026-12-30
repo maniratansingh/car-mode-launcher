@@ -194,6 +194,20 @@ interact with it while driving.
 - **No overlays:** an earlier version had a floating navigation pill over other apps; it was
   removed because Android's own navigation bar already does that job.
 
+## Branches / contributing
+
+- **`main`** — stable code only. Every commit here is expected to build and work on the test tablet (realme Pad RMP2103, Android 11).
+- **`testing`** — experiments, untested features, in-progress UI changes. Push your work here, build it (`./fetch-libs.sh && ./build.sh`), test on the tablet, then open a PR / merge to `main` once verified.
+- Releases are tagged from `main` (`v1.2` = current) with `CarMode.apk` attached.
+
+```sh
+git checkout testing
+# ... make changes, ./build.sh, adb install -r CarMode.apk, test ...
+git commit -am "what you tried and what happened"
+git push origin testing
+# once verified: merge testing -> main and tag a new release
+```
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Shizuku API libraries are downloaded from their Maven coordinates
